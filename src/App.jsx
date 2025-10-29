@@ -93,8 +93,13 @@ function App() {
       };
   return (
     <>
-    <header>
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <title>Gokul Portfolio</title>
+    </head>
+    <body>
+    <header>
       <div id="nav">
         <nav>
         <span><b>Profolio</b></span>
@@ -111,6 +116,7 @@ function App() {
       <Education />
       <Experience />
     </section>
+    </body>
     <footer>
       <h4>Gokulnath Janarthanan</h4>
       <span>A Frontend focused Web Developer building the Frontend of Websites and Web Applications that leads to the success of the overall product</span>
