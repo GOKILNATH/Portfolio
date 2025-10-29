@@ -93,16 +93,11 @@ function App() {
       };
   return (
     <>
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Gokul Portfolio</title>
-    </head>
     <body>
     <header>
       <div id="nav">
         <nav>
-        <span><b>Profolio</b></span>
+        <span><b>Portfolio</b></span>
         <button onClick={()=>handleButtonClick('home')}>Home</button>
         <button onClick={()=>handleButtonClick('aboutme')}>About Me</button>
         <button onClick={()=>handleButtonClick('education')}>Education</button>
